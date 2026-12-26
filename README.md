@@ -14,7 +14,3 @@ Estudante de Sistemas de Informação na UFF.
 
 ![Stats](./profile/stats.svg) ![Linguagens](./profile/langs.svg)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img alt="Contribuições" src="./profile/snake.svg" />
-</picture>
