@@ -12,5 +12,4 @@ Estudante de Sistemas de Informação na UFF.
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-![Stats](./profile/stats.svg) ![Linguagens](./profile/langs.svg)
 
